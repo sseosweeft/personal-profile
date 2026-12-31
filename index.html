@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Personal profile website of Ifa, a Software Engineering student at Institut Teknologi Sepuluh Nopember.">
+
+    <title>Personal Profile | Ifa</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">Ifa<span>.</span></a>
+
+            <button
+                id="menu-toggle"
+                class="menu-toggle"
+                aria-label="Buka navigasi"
+                aria-expanded="false"
+                aria-controls="nav-links">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <section id="home" class="hero container">
+
+            <div class="hero-content">
+
+                <p id="greeting" class="greeting">
+                    Hello, Welcome!
+                </p>
+
+                <p class="hero-label">
+                    WELCOME TO MY PERSONAL WEBSITE
+                </p>
+
+                <h1>
+                    Halo, saya <span>Ifa</span>
+                </h1>
+
+                <h2>Mahasiswa Rekayasa Perangkat Lunak</h2>
+
+                <p class="hero-description">
+                    Saya tertarik pada dunia teknologi,
+                    pengembangan website, dan desain antarmuka
+                    pengguna. Saya senang mempelajari hal baru
+                    dan mengembangkan kemampuan melalui berbagai proyek.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#about" class="btn primary-btn">
+                        Tentang Saya
+                    </a>
+
+                    <a href="#contact" class="btn secondary-btn">
+                        Hubungi Saya
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="images/foto-profil.jpg"
+                    alt="Foto profil Ifa">
+            </div>
+
+        </section>
+
+        <section id="about" class="about section">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">GET TO KNOW ME</p>
+                    <h2>About <span>Me</span></h2>
+                    <p>Kenali saya lebih dekat.</p>
+                </div>
+
+                <div class="about-content">
+
+                    <div class="about-text">
+                        <h3>Perkenalkan, saya Ifa!</h3>
+
+                        <p>
+                            Saya merupakan mahasiswa yang memiliki
+                            ketertarikan pada bidang teknologi dan
+                            pengembangan perangkat lunak.
+                        </p>
+
+                        <p>
+                            Selama perkuliahan, saya mempelajari
+                            berbagai hal seperti pemrograman,
+                            pengembangan website, perancangan sistem,
+                            dan desain antarmuka.
+                        </p>
+
+                        <p>
+                            Saya percaya bahwa proses belajar dan
+                            mencoba hal baru merupakan bagian penting
+                            untuk terus berkembang.
+                        </p>
+                    </div>
+
+                    <div class="about-card">
+
+                        <div class="info-item">
+                            <strong>Nama</strong>
+                            <span>Rokhmatul Ilma Khanifa</span>
+                        </div>
+
+                        <div class="info-item">
+                            <strong>Program Studi</strong>
+                            <span>Rekayasa Perangkat Lunak</span>
+                        </div>
+
+                        <div class="info-item">
+                            <strong>Universitas</strong>
+                            <span>Institut Teknologi Sepuluh Nopember</span>
+                        </div>
+
+                        <div class="info-item">
+                            <strong>Minat</strong>
+                            <span>Web Development</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="skills" class="skills section">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">WHAT I CAN DO</p>
+                    <h2>My <span>Skills</span></h2>
+                    <p>
+                        Beberapa kemampuan yang sedang saya pelajari
+                        dan kembangkan.
+                    </p>
+                </div>
+
+                <div class="skills-container">
+
+                    <div class="skill-card">
+                        <div class="skill-icon">HTML</div>
+                        <h3>HTML</h3>
+                        <p>
+                            Membuat struktur dan konten halaman website.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">CSS</div>
+                        <h3>CSS</h3>
+                        <p>
+                            Mengatur tampilan, warna, dan layout website.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">UI</div>
+                        <h3>UI Design</h3>
+                        <p>
+                            Mempelajari desain antarmuka yang menarik.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">C</div>
+                        <h3>Programming</h3>
+                        <p>
+                            Mempelajari dasar pemrograman dan logika.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="projects" class="projects section">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">MY RECENT WORK</p>
+                    <h2>My <span>Projects</span></h2>
+                    <p>
+                        Beberapa proyek yang pernah saya kerjakan.
+                    </p>
+                </div>
+
+                <div class="projects-container">
+
+                    <article class="project-card">
+
+                        <div class="project-number">01</div>
+
+                        <div class="project-info">
+                            <h3>BookShelf</h3>
+
+                            <p>
+                                Aplikasi pencatatan dan pemantauan
+                                aktivitas membaca buku yang dikembangkan
+                                menggunakan Flutter.
+                            </p>
+
+                            <div class="project-tags">
+                                <span class="project-tag">Flutter</span>
+                                <span class="project-tag">Dart</span>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <article class="project-card">
+
+                        <div class="project-number">02</div>
+
+                        <div class="project-info">
+                            <h3>Sadida Fried Chicken</h3>
+
+                            <p>
+                                Website informasi usaha kuliner yang
+                                menampilkan menu, cabang, dan ulasan
+                                pelanggan.
+                            </p>
+
+                            <div class="project-tags">
+                                <span class="project-tag">HTML</span>
+                                <span class="project-tag">CSS</span>
+                                <span class="project-tag">PHP</span>
+                            </div>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="contact" class="contact section">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">LET'S CONNECT</p>
+                    <h2>Contact <span>Me</span></h2>
+
+                    <p>
+                        Jangan ragu untuk menghubungi saya melalui
+                        informasi kontak berikut.
+                    </p>
+                </div>
+
+                <div class="contact-card">
+
+                    <div class="contact-item">
+                        <h3>Email</h3>
+
+                        <a href="mailto:rokhmatulilmakhanifa19@gmail.com">
+                            rokhmatulilmakhanifa19@gmail.com
+                        </a>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>Instagram</h3>
+
+                        <a
+                            href="https://www.instagram.com/fhai.fafaa"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Instagram
+                        </a>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>GitHub</h3>
+
+                        <a
+                            href="https://github.com/sseosweeft"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            GitHub
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>
+                &copy; 2026 Ifa. Created with
+                <span>HTML, CSS & JavaScript</span>.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
